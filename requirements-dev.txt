@@ -1,0 +1,26 @@
+# Development tools for LSP and enhanced IDE support
+-r requirements.txt
+
+# LSP servers
+python-lsp-server[all]>=1.7.0
+ruff-lsp>=0.0.40
+pylsp-mypy>=0.6.0
+pylsp-black>=0.5.0
+python-lsp-ruff>=0.3.0
+
+# Debugging and profiling
+debugpy>=1.6.0
+
+# Documentation
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
+
+# Testing coverage
+pytest-cov>=4.0.0
+pytest-xdist>=3.0.0
+
+# Type checking
+types-pyyaml>=6.0.0
+types-markdown>=3.4.0
+types-bleach>=6.0.0
+types-openpyxl>=3.1.0

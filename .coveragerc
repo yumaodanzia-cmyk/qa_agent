@@ -1,0 +1,26 @@
+[run]
+source = src
+omit =
+    */tests/*
+    */test_*.py
+    */__pycache__/*
+    */setup.py
+    */conftest.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    if self.debug
+    raise AssertionError
+    raise NotImplementedError
+    if 0:
+    if __name__ == .__main__.:
+    class .*Test
+
+[html]
+directory = coverage_html_report
+title = Test Tool Coverage Report
+
+[xml]
+output = coverage.xml
